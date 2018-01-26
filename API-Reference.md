@@ -68,7 +68,7 @@ base URL : habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 {
   "user": "user-token",
   "todo": "todo-title",
-  "update: {
+  "update": {
     "done": true
   }
 }
