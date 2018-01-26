@@ -81,7 +81,7 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 ```json
 {
   "user": "user-token",
-  "todo": "todo-title"
+  "todo": "todo-title",
   "updated": {
     "done": true
   }
