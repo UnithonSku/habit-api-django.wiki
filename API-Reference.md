@@ -8,7 +8,7 @@
 
 ## API Reference
 
-base URL : habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
+base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 
 ### POST /todos
 해당 user 의 모든 todo(해당 날짜에 한함) 을 리턴함
