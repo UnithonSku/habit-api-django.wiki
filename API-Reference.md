@@ -75,8 +75,6 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 ```
 Update 에 들어가는 정보는 `title`, `done` 중 하나! 
 
-- Response
-
 - Response: HTTP 200 OK
 ```json
 {
