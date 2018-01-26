@@ -16,7 +16,7 @@ base URL : habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Request body
 ```json
 {
-  "user": "token-in-string"
+  "user": "user-token"
 }
 ```
 
@@ -40,9 +40,52 @@ base URL : habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 ### POST /todos/create
 해당 user 의 해당 todo 를 생성함
 
+- Request body
+```json
+{
+  "user": "user-token",
+  "todo": "todo-title"
+}
+```
+
+- Response: HTTP 201 Created
+```json
+{
+  "user": "user-token",
+  "created": {
+    "title": "todo-title",
+    "date": "today",
+    "done": false
+  }
+}
+```
 
 ### POST /todos/update
 해당 user 의 해당 todo 의 내용을 변경함
+
+- Request body
+```json
+{
+  "user": "user-token",
+  "todo": "todo-title",
+  "update: {
+    "done": true
+  }
+}
+```
+Update 에 들어가는 정보는 `title`, `done` 중 하나! 
+
+- Response
+
+- Response: HTTP 200 OK
+{
+  "user": "user-token",
+  "todo": "todo-title"
+  "updated": {
+    "done": true
+  }
+}
+```
 
 ### POST /todos/delete
 해당 user 의 해당 todo 를 삭제함
