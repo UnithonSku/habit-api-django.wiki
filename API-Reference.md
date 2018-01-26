@@ -1,4 +1,14 @@
-## TODO
+# TODO API
+
+## HTTP 응답코드 해석법
+
+- HTTP 2xx : 정상적인 요청의 정상적인 응답이 반환됨
+- HTTP 4xx : 클라이언트의 요청이 잘못됨
+- HTTP 5xx : 서버에서의 처리가 잘못됨(클라이언트는 아무 잘못 X)
+
+## API Reference
+
+base URL : habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 
 ### POST /todos
 해당 user 의 모든 todo(해당 날짜에 한함) 을 리턴함
@@ -6,11 +16,11 @@
 - Request body
 ```json
 {
-  "token": "token-in-string"
+  "user": "token-in-string"
 }
 ```
 
-- Response
+- Response: HTTP 200 OK
 ```json
 {
   "user": "user-token",
@@ -26,3 +36,13 @@
   ]
 }
 ```
+
+### POST /todos/create
+해당 user 의 해당 todo 를 생성함
+
+
+### POST /todos/update
+해당 user 의 해당 todo 의 내용을 변경함
+
+### POST /todos/delete
+해당 user 의 해당 todo 를 삭제함
