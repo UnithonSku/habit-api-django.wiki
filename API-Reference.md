@@ -78,6 +78,7 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 - Response
 
 - Response: HTTP 200 OK
+```json
 {
   "user": "user-token",
   "todo": "todo-title"
@@ -89,3 +90,23 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 
 ### POST /todos/delete
 해당 user 의 해당 todo 를 삭제함
+
+- Request body
+```json
+{
+  "user": "user-token",
+  "todo": "todo-title"
+}
+```
+
+- Response: HTTP 200 OK
+```json
+{
+  "user": "user-token",
+  "deleted": {
+    "title": "todo-title",
+    "date": "today",
+    "done": false
+  }
+}
+```
