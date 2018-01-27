@@ -39,13 +39,18 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 ```
 
 ### POST /todos/create
-해당 user 의 해당 todo 를 생성함
+해당 user 의 해당 todo 를 생성함. 종료 날짜 까지 생성하며, 없을 시 하루만 생성
 
 - Request body
 ```json
 {
   "user": "user-token",
-  "todo": "todo-title"
+  "todo": "todo-title",
+  "until": {
+    "year": 2018,
+    "month": 2,
+    "day": 7
+  }
 }
 ```
 
