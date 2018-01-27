@@ -67,12 +67,27 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Response: HTTP 201 Created
 ```json
 {
-    "user": "user-token",
-    "created": {
-        "title": "todo-title",
-        "date": "today",
-        "done": false
-    }
+    "user": "sampleid",
+    "created": [
+        {
+            "id": "33fe2171-d785-43a6-8e4e-458f6a557dc9",
+            "title": "배틀그라운드 10킬하기",
+            "date": "2018-01-28",
+            "done": false
+        },
+        {
+            "id": "4566f173-1e07-492b-993e-566eaacf18f7",
+            "title": "배틀그라운드 10킬하기",
+            "date": "2018-01-29",
+            "done": false
+        },
+        {
+            "id": "aadecf23-d0e0-4fba-a532-e1bdc2664eb6",
+            "title": "배틀그라운드 10킬하기",
+            "date": "2018-01-30",
+            "done": false
+        },
+    ]
 }
 ```
 
