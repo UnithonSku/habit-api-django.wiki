@@ -56,7 +56,7 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 {
     "user": "user-token",
     "todo": "todo-title",
-    "order: 3,
+    "order": 3,
     "until": {
         "year": 2018,
         "month": 2,
