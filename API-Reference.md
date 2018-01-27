@@ -10,7 +10,7 @@
 
 base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 
-### POST /todos
+### POST /todos/
 해당 user 의 모든 todo(해당 달에 한함) 을 리턴함. 미래의 todo 는 리턴하지 않음!
 
 - Request body
@@ -48,7 +48,7 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 }
 ```
 
-### POST /todos/create
+### POST /todos/create/
 해당 user 의 해당 todo 를 생성함. 종료 날짜 까지 생성하며, 없을 시 하루만 생성
 
 - Request body
@@ -91,7 +91,7 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 }
 ```
 
-### POST /todos/update
+### POST /todos/update/
 해당 user 의 해당 todo 의 내용을 변경함
 
 - Request body
@@ -117,7 +117,7 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 }
 ```
 
-### POST /todos/delete
+### POST /todos/delete/
 해당 user 의 해당 todo 를 삭제함
 
 - Request body
