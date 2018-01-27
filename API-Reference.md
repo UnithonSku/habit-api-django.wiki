@@ -11,12 +11,13 @@
 base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 
 ### POST /todos
-해당 user 의 모든 todo(해당 날짜에 한함) 을 리턴함
+해당 user 의 모든 todo(해당 달에 한함) 을 리턴함. 미래의 todo 는 리턴하지 않음!
 
 - Request body
 ```json
 {
-  "user": "user-token"
+  "user": "user-token",
+  "month": 5
 }
 ```
 
