@@ -16,8 +16,8 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Request body
 ```json
 {
-  "user": "user-token",
-  "month": 5
+    "user": "user-token",
+    "month": 5
 }
 ```
 
@@ -54,25 +54,25 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Request body
 ```json
 {
-  "user": "user-token",
-  "todo": "todo-title",
-  "until": {
-    "year": 2018,
-    "month": 2,
-    "day": 7
-  }
+    "user": "user-token",
+    "todo": "todo-title",
+    "until": {
+        "year": 2018,
+        "month": 2,
+        "day": 7
+    }
 }
 ```
 
 - Response: HTTP 201 Created
 ```json
 {
-  "user": "user-token",
-  "created": {
-    "title": "todo-title",
-    "date": "today",
-    "done": false
-  }
+    "user": "user-token",
+    "created": {
+        "title": "todo-title",
+        "date": "today",
+        "done": false
+    }
 }
 ```
 
@@ -82,11 +82,11 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Request body
 ```json
 {
-  "user": "user-token",
-  "todo": "todo-title",
-  "update": {
-    "done": true
-  }
+    "user": "user-token",
+    "todo": "todo-title",
+    "update": {
+      "done": true
+    }
 }
 ```
 Update 에 들어가는 정보는 `title`, `done` 중 하나! 
@@ -94,11 +94,11 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 - Response: HTTP 200 OK
 ```json
 {
-  "user": "user-token",
-  "todo": "todo-title",
-  "updated": {
-    "done": true
-  }
+    "user": "user-token",
+    "todo": "todo-title",
+    "updated": {
+        "done": true
+    }
 }
 ```
 
@@ -108,19 +108,19 @@ Update 에 들어가는 정보는 `title`, `done` 중 하나!
 - Request body
 ```json
 {
-  "user": "user-token",
-  "todo": "todo-title"
+    "user": "user-token",
+    "todo": "todo-title"
 }
 ```
 
 - Response: HTTP 200 OK
 ```json
 {
-  "user": "user-token",
-  "deleted": {
-    "title": "todo-title",
-    "date": "today",
-    "done": false
-  }
+    "user": "user-token",
+    "deleted": {
+        "title": "todo-title",
+        "date": "today",
+        "done": false
+    }
 }
 ```
