@@ -24,17 +24,27 @@ base URL : http://habitapidjango-env.ap-northeast-2.elasticbeanstalk.com
 - Response: HTTP 200 OK
 ```json
 {
-  "user": "user-token",
-  "todos": [
-    {
-      "title": "팔굽혀펴기 20개 하기",
-      "done": true
-    },
-    {
-      "title": "배틀그라운드 치킨먹기",
-      "done": false
-    }
-  ]
+    "user": "sampleid",
+    "todos": [
+        {
+            "id": "1ddc3d5d-7068-4c61-9594-da0c5d8f86e8",
+            "title": "SAMPLE TODO",
+            "date": "2018-01-01",
+            "done": false
+        },
+        {
+            "id": "7bb5c891-71e0-4cdc-931d-fa8e53e88343",
+            "title": "SAMPLE TODO",
+            "date": "2018-01-02",
+            "done": false
+        },
+        {
+            "id": "a5da51e7-0b63-4ffb-8781-c65c801630b7",
+            "title": "SAMPLE TODO",
+            "date": "2018-01-03",
+            "done": false
+        },
+    ]
 }
 ```
 
